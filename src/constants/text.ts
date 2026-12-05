@@ -117,6 +117,8 @@ export const TEXT = {
   footerHome: 'Home',
   footerAbout: 'About',
   footerSources: 'Price data from',
+  footerDisclaimer:
+    'Keywise is not responsible for the sellers on the marketplaces. We recommend double-checking the activation region and the seller\'s terms before you buy.',
   footerVibedMarket: 'View the project on Vibed Market',
   footerAlternativeTo: 'View the project on AlternativeTo',
 } as const;

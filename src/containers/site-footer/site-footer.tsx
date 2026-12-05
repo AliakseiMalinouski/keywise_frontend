@@ -32,6 +32,7 @@ export function SiteFooter({ nav }: SiteFooterProps) {
         ))}
         .
       </p>
+      <p className={styles.disclaimer}>{TEXT.footerDisclaimer}</p>
       <p className={styles.bottom}>
         <a
           className={styles.link}
