@@ -70,6 +70,7 @@ export const TEXT = {
   footerSectionHeading: 'Site information',
   footerNavHeading: 'Page links',
   footerSourcesHeading: 'Price data sources',
+  footerCommunitiesHeading: 'Gaming communities',
   introSections: [
     {
       heading: 'Compare offers in one search',
@@ -120,5 +121,6 @@ export const TEXT = {
   footerDisclaimer:
     'Keywise is not responsible for the sellers on the marketplaces. We recommend double-checking the activation region and the seller\'s terms before you buy.',
   footerVibedMarket: 'View the project on Vibed Market',
+  footerGithub: 'View the project on GitHub',
   footerAlternativeTo: 'View the project on AlternativeTo',
 } as const;
