@@ -22,7 +22,7 @@
   flex-shrink: 0;
   border-radius: 50%;
   border: 2px solid #d4d4d8;
-  border-top-color: #18181b;
+  border-top-color: var(--loader);
   animation: spin 0.65s linear infinite;
 }
 

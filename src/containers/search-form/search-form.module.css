@@ -54,7 +54,7 @@
 
 .input:disabled {
   color: #a1a1aa;
-  background: #fafafa;
+  background: var(--kw-bg);
 }
 
 .submit {
@@ -67,12 +67,13 @@
   font-weight: 560;
   white-space: nowrap;
   color: #fafafa;
-  background: #18181b;
+  background: var(--kw-accent);
   cursor: pointer;
 }
 
 .submit:hover:not(:disabled) {
-  background: #27272a;
+  box-shadow: inset 0 2px 6px rgb(0 0 0 / 28%);
+  transition: 0.5s;
 }
 
 .submit:disabled {

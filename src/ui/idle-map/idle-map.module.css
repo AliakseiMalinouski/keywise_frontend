@@ -40,7 +40,7 @@
 
 .active,
 .active:hover {
-  fill: #18181b;
+  fill: var(--kw-accent);
 }
 
 .label {

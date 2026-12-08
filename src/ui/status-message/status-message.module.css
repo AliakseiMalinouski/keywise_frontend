@@ -13,6 +13,6 @@
 
 .empty {
   color: #52525b;
-  background: #fafafa;
+  background: var(--kw-bg);
   border: 1px solid #ececec;
 }

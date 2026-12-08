@@ -40,7 +40,7 @@
 }
 
 .toggle:focus-visible {
-  outline: 2px solid #18181b;
+  outline: 2px solid var(--kw-accent);
   outline-offset: 3px;
   border-radius: 8px;
 }

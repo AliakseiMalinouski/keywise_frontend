@@ -6,8 +6,8 @@
 .arrow {
   width: 6.72px;
   height: 6.72px;
-  border-right: 1.6px solid #18181b;
-  border-bottom: 1.6px solid #18181b;
+  border-right: 1.6px solid var(--kw-accent);
+  border-bottom: 1.6px solid var(--kw-accent);
   transform: rotate(45deg);
   transition: transform 0.16s ease;
 }
