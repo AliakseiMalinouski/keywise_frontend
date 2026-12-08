@@ -1,4 +1,4 @@
-export const STEAM_STORE_URL = 'https://store.steampowered.com/';
+const STEAM_STORE_URL = 'https://store.steampowered.com/';
 
 export const VIBED_MARKET = {
   href: 'https://www.vibedmarket.com/app/keywise?ref=open-button',
