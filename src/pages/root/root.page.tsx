@@ -11,7 +11,8 @@ import { SearchResults } from '&containers/search-results';
 import { SiteFooter } from '&containers/site-footer';
 import { SiteNav } from '&containers/site-nav';
 
-import { useCopyGameLink, useSearch } from '../../hooks';
+import { useCopyGameLink } from '../../hooks/use-copy-game-link';
+import { useSearch } from '../../hooks/use-search';
 import * as styles from './root.page.module.css';
 
 export function RootPage() {

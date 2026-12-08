@@ -1,6 +1,6 @@
 import type { SearchResponse } from '&network';
 import { STATUS, TEXT, type SearchRegion, type Status } from '&constants';
-import { useSearchLoadingMessage } from '../../hooks';
+import { useSearchLoadingMessage } from '../../hooks/use-search-loading-message';
 import { IdleMap } from '&ui/idle-map';
 import { OffersTable } from '&ui/offers-table';
 import { SearchLoader } from '&ui/search-loader';
