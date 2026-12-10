@@ -6,11 +6,13 @@ import { defineConfig } from '@rspack/cli';
 import { rspack, type SwcLoaderOptions } from '@rspack/core';
 import { ReactRefreshRspackPlugin } from '@rspack/plugin-react-refresh';
 
+const LOCAL_BACKEND_API_PATH = 'http://localhost:3000/';
+
 const getApiPath = () => {
   const isDev = process.env.NODE_ENV === 'development';
 
   if(isDev) {
-    return 'http://localhost:3000/'
+    return LOCAL_BACKEND_API_PATH;
   }
 
   return process.env.KEYWISE_API_PATH ?? '';

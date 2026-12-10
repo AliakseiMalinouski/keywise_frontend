@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { searchGames, SearchResponse } from "&network";
-import { DEFAULT_REVIEW_LANG, DEFAULT_SEARCH_REGION, isSearchRegion, ReviewLang, SearchRegion, STATUS, Status, TEXT } from "&constants";
+import { DEFAULT_REVIEW_LANG, DEFAULT_SEARCH_REGION, isSearchRegion, normalizeQuery, ReviewLang, SearchRegion, STATUS, Status, TEXT } from "&constants";
 
 type SearchContext = {
     query: string;
@@ -24,7 +24,7 @@ export const useSearch = () => {
     const [reviewLang, setReviewLang] = useState<ReviewLang>(DEFAULT_REVIEW_LANG);
     const [searchContext, setSearchContext] = useState<SearchContext | null>(null);
     const [query, setQuery] = useState(
-        () => new URLSearchParams(window.location.search).get("game")?.trim() ?? '',
+        () => normalizeQuery(new URLSearchParams(window.location.search).get("game")),
     );
     const startedFromUrl = useRef(false);
 
@@ -69,7 +69,7 @@ export const useSearch = () => {
         }
 
         const params = new URLSearchParams(window.location.search);
-        const game = params.get("game")?.trim();
+        const game = normalizeQuery(params.get("game"));
         const hasRegion = Boolean(params.get("region")?.trim());
         if (!game && !hasRegion) {
             return;

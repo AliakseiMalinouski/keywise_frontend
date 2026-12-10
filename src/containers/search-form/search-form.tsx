@@ -1,6 +1,10 @@
 import { useEffect, useState, type FormEvent } from 'react';
 
 import {
+  MAX_QUERY_LENGTH,
+  MAX_STEAM_LENGTH,
+  normalizeQuery,
+  normalizeSteam,
   TEXT,
   type SearchRegion,
 } from '&constants';
@@ -40,12 +44,12 @@ export function SearchForm({
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const nextQuery = query.trim();
+    const nextQuery = normalizeQuery(query);
     if (!nextQuery || disabled) {
       return;
     }
 
-    onSubmit(nextQuery, region, steam.trim());
+    onSubmit(nextQuery, region, normalizeSteam(steam));
   }
 
   return (
@@ -62,6 +66,7 @@ export function SearchForm({
               className={styles.input}
               type="text"
               name="q"
+              maxLength={MAX_QUERY_LENGTH}
               value={query}
               onChange={(event) => onQueryChange(event.target.value)}
               placeholder={TEXT.gamePlaceholder}
@@ -98,6 +103,7 @@ export function SearchForm({
             className={styles.input}
             type="text"
             name="steam"
+            maxLength={MAX_STEAM_LENGTH}
             value={steam}
             onChange={(event) => setSteam(event.target.value)}
             placeholder={TEXT.steamPlaceholder}

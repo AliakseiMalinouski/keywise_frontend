@@ -2,7 +2,7 @@ import { act, renderHook, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { searchGames } from '&network';
-import { DEFAULT_SEARCH_REGION, STATUS, TEXT } from '&constants';
+import { DEFAULT_SEARCH_REGION, MAX_QUERY_LENGTH, STATUS, TEXT } from '&constants';
 
 import { searchResponseFixture } from '../__fixtures__/search-response.ts';
 import { useSearch } from '../use-search.ts';
@@ -19,6 +19,26 @@ describe('useSearch', () => {
 
   afterEach(() => {
     window.history.replaceState(null, '', '/');
+  });
+
+  it('normalizes and truncates the game from the URL', async () => {
+    searchGamesMock.mockResolvedValue(searchResponseFixture);
+    const long = 'a'.repeat(5000);
+    window.history.replaceState(null, '', `/?game=%20${long}%0A&region=us`);
+
+    const { result } = renderHook(() => useSearch());
+
+    await waitFor(() => expect(searchGamesMock).toHaveBeenCalledTimes(1));
+    expect(result.current.outputs.query).toBe('a'.repeat(MAX_QUERY_LENGTH));
+    expect(searchGamesMock.mock.calls[0][0]).toBe('a'.repeat(MAX_QUERY_LENGTH));
+  });
+
+  it('does not search when the game from the URL is only control characters', () => {
+    window.history.replaceState(null, '', '/?game=%00%07%20');
+
+    renderHook(() => useSearch());
+
+    expect(searchGamesMock).not.toHaveBeenCalled();
   });
 
   it('starts idle with defaults', () => {

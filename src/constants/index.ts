@@ -9,6 +9,12 @@ export {
   REVIEW_LANGUAGE_OPTIONS,
   type ReviewLang,
 } from './review-languages.ts';
+export {
+  MAX_QUERY_LENGTH,
+  MAX_STEAM_LENGTH,
+  normalizeQuery,
+  normalizeSteam,
+} from './input-limits.ts';
 export { STATUS, type Status } from './status.ts';
 export { TEXT } from './text.ts';
 export {
