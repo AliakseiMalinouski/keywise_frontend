@@ -6,9 +6,19 @@ import { defineConfig } from '@rspack/cli';
 import { rspack, type SwcLoaderOptions } from '@rspack/core';
 import { ReactRefreshRspackPlugin } from '@rspack/plugin-react-refresh';
 
+const getApiPath = () => {
+  const isDev = process.env.NODE_ENV === 'development';
+
+  if(isDev) {
+    return 'http://localhost:3000/'
+  }
+
+  return process.env.KEYWISE_API_PATH ?? '';
+};
+
 const root = path.dirname(fileURLToPath(import.meta.url));
 const isDev = process.env.NODE_ENV === 'development';
-const apiPath = process.env.KEYWISE_API_PATH ?? '';
+const apiPath = getApiPath();
 
 export default defineConfig({
   entry: {
