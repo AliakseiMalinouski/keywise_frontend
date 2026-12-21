@@ -1,14 +1,17 @@
+import { lazy } from 'react';
+
 import type { SearchResponse } from '&network';
 import { STATUS, TEXT, type SearchRegion, type Status } from '&constants';
 import { useSearchLoadingMessage } from '../../hooks/use-search-loading-message';
 import { IdleMap } from '&ui/idle-map';
-import { OffersTable } from '&ui/offers-table';
 import { SearchLoader } from '&ui/search-loader';
 import { SearchResetButton } from '&ui/search-reset';
 import { StatusMessage } from '&ui/status-message';
-import { Wishlist } from '&ui/wishlist';
 
 import * as styles from './search-results.module.css';
+
+const WithListLazy = lazy(() => import('&ui/wishlist').then((m) => ({ default: m.Wishlist })));
+const OffersTableLazy = lazy(() => import('&ui/offers-table').then((m) => ({ default: m.OffersTable })));
 
 type SearchResultsProps = {
   status: Status;
@@ -59,8 +62,8 @@ export function SearchResults({
         <StatusMessage kind={STATUS.error}>{error}</StatusMessage>
       )}
 
-      {wishlist && <Wishlist games={wishlist} />}
-      {isSuccess && <OffersTable data={data} />}
+      {wishlist && <WithListLazy games={wishlist} />}
+      {isSuccess && <OffersTableLazy data={data} />}
     </section>
   );
 }
