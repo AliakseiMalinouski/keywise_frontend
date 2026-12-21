@@ -104,6 +104,10 @@ export const TEXT = {
           heading: 'Regional and platform locks',
           text: 'Activation region and launcher requirements vary by listing—double-check them on the store page.',
         },
+        {
+          heading: 'Check for a Steam sale',
+          text: 'It is also worth checking whether a major sale is running on Steam before you buy.',
+        },
       ],
     },
   ],
@@ -119,7 +123,7 @@ export const TEXT = {
   footerAbout: 'About',
   footerSources: 'Price data from',
   footerDisclaimer:
-    'Keywise is not responsible for the sellers on the marketplaces. We recommend double-checking the activation region and the seller\'s terms before you buy.',
+    'Keywise is not responsible for the sellers on the marketplaces. We recommend double-checking the activation region and the seller\'s terms before you buy. It is also worth checking whether a major sale is running on Steam before you buy.',
   footerVibedMarket: 'View the project on Vibed Market',
   footerGithub: 'View the project on GitHub',
   footerAlternativeTo: 'View the project on AlternativeTo',

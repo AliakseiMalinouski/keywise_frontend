@@ -1,6 +1,6 @@
 # Keywise frontend
 
-**[Keywise](https://github.com/AliakseiMalinouski/keywise)** is a free web app for comparing PC game key prices in one search—no account, no hopping between deal sites.
+**[Keywise](https://github.com/AliakseiMalinouski/keywise)** is a free lightweight web app for comparing PC game key prices in one search—no account, no hopping between deal sites.
 
 **Live:** [www.keywise.online](https://www.keywise.online/)
 
