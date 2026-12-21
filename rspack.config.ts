@@ -28,6 +28,7 @@ export default defineConfig({
   },
   output: {
     path: path.join(root, 'dist'),
+    publicPath: '/',
     clean: true,
   },
   target: ['browserslist:last 2 versions, > 0.2%, not dead, Firefox ESR'],
@@ -86,6 +87,11 @@ export default defineConfig({
     }),
     new rspack.HtmlRspackPlugin({
       template: './index.html',
+    }),
+    // Static hosting has no SPA fallback, so client routes need their own HTML file.
+    new rspack.HtmlRspackPlugin({
+      template: './about.html',
+      filename: 'about/index.html',
     }),
     new rspack.DefinePlugin({
       'process.env.KEYWISE_API_PATH': JSON.stringify(apiPath),
