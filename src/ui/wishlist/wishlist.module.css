@@ -1,7 +1,7 @@
 .card {
   display: grid;
-  gap: 11.2px;
-  padding: 16px 16.8px;
+  gap: 12px;
+  padding: 16px 16px;
   border: 1px solid #ececec;
   border-radius: 12px;
   background: #fff;
@@ -47,7 +47,7 @@
 
 .empty {
   margin: 0;
-  font-size: 14.4px;
+  font-size: 14px;
   color: #52525b;
 }
 

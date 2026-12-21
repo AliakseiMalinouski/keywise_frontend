@@ -13,8 +13,8 @@
 .card {
   position: relative;
   display: grid;
-  gap: 4.8px;
-  padding: 16px 16.8px;
+  gap: 4px;
+  padding: 16px 16px;
   border: 1px solid #18181b;
   border-radius: 12px;
   background: #fff;
@@ -71,13 +71,13 @@
 
 .header {
   display: grid;
-  gap: 4.8px;
+  gap: 4px;
   padding-right: 108px;
 }
 
 .kicker {
   margin: 0;
-  font-size: 11.52px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -86,15 +86,15 @@
 
 .title {
   margin: 0;
-  font-size: 16.8px;
+  font-size: 16px;
   font-weight: 600;
   letter-spacing: -0.02em;
   color: #18181b;
 }
 
 .price {
-  margin: 2.4px 0 0;
-  font-size: 21.6px;
+  margin: 2px 0 0;
+  font-size: 22px;
   font-weight: 650;
   letter-spacing: -0.03em;
   color: #18181b;
@@ -102,18 +102,18 @@
 
 .meta {
   margin: 0;
-  font-size: 13.12px;
+  font-size: 14px;
   color: #71717a;
 }
 
 .footer {
-  margin: 5.6px 0 0;
+  margin: 6px 0 0;
 }
 
 .link {
   width: fit-content;
   color: #18181b;
-  font-size: 13.76px;
+  font-size: 14px;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
@@ -128,20 +128,20 @@
 
 .share {
   position: absolute;
-  top: 11.2px;
-  right: 11.2px;
+  top: 12px;
+  right: 12px;
   z-index: 1;
   display: inline-flex;
   align-items: center;
-  gap: 6.4px;
+  gap: 6px;
   margin: 0;
-  padding: 6.72px 12px;
+  padding: 6px 12px;
   border: 0;
   border-radius: 999px;
   background: #2563eb;
   color: #fff;
   font: inherit;
-  font-size: 13.12px;
+  font-size: 14px;
   font-weight: 620;
   letter-spacing: -0.01em;
   cursor: pointer;
@@ -166,7 +166,7 @@
 }
 
 .shareIcon {
-  width: 15.2px;
-  height: 15.2px;
+  width: 16px;
+  height: 16px;
   flex-shrink: 0;
 }

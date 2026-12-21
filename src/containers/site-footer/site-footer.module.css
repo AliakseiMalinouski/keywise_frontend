@@ -6,8 +6,8 @@
 }
 
 .sectionHeading {
-  margin: 0 0 8.8px;
-  font-size: 12.48px;
+  margin: 0 0 8px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -20,21 +20,21 @@
 
 .sources {
   margin: 0;
-  font-size: 12.48px;
+  font-size: 12px;
   line-height: 1.45;
   color: #a1a1aa;
 }
 
 .disclaimer {
   margin: 8px 0 0;
-  font-size: 12.48px;
+  font-size: 12px;
   line-height: 1.45;
   color: #a1a1aa;
 }
 
 .bottom {
   margin: 16px 0 0;
-  font-size: 12.48px;
+  font-size: 12px;
   line-height: 1.45;
   color: #a1a1aa;
 }

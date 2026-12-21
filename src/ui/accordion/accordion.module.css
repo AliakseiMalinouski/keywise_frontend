@@ -42,11 +42,11 @@
 }
 
 .arrow {
-  width: 6.72px;
-  height: 6.72px;
+  width: 6px;
+  height: 6px;
   flex-shrink: 0;
-  border-right: 1.6px solid currentColor;
-  border-bottom: 1.6px solid currentColor;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
   color: #18181b;
   transform: rotate(45deg);
   transition: transform 0.18s ease;
@@ -72,7 +72,7 @@
 }
 
 .panelOpen .inner {
-  padding-top: 10.4px;
+  padding-top: 10px;
 }
 
 @media (prefers-reduced-motion: reduce) {

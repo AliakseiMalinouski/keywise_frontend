@@ -5,14 +5,14 @@
 
 .content {
   display: grid;
-  gap: 7.2px;
+  gap: 8px;
   align-content: start;
 }
 
 .link {
   justify-self: start;
   margin-left: 12px;
-  font-size: 13.44px;
+  font-size: 14px;
   font-weight: 560;
   color: #52525b;
   text-decoration: none;
@@ -65,10 +65,10 @@
 
 .placeholder {
   margin: 0;
-  padding: 10.4px 12px;
+  padding: 10px 12px;
   border: 1px dashed var(--rating-placeholder-border);
   border-radius: 10px;
-  font-size: 14.4px;
+  font-size: 14px;
   line-height: 1.45;
   color: #475569;
   background: rgb(255 255 255 / 55%);

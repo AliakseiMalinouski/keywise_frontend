@@ -19,7 +19,7 @@
 .main {
   min-width: 0;
   display: grid;
-  gap: 17.6px;
+  gap: 18px;
 }
 
 @media (max-width: 900px) {
@@ -30,11 +30,11 @@
 
 .header {
   display: grid;
-  gap: 7.2px;
+  gap: 8px;
 }
 
 .siteNav {
-  margin-top: 2.4px;
+  margin-top: 2px;
 }
 
 .kicker {
@@ -48,7 +48,7 @@
 
 .title {
   margin: 0;
-  font-size: 27.2px;
+  font-size: 28px;
   font-weight: 620;
   letter-spacing: -0.03em;
   color: #18181b;
@@ -56,7 +56,7 @@
 
 .sectionHeading {
   margin: 0;
-  font-size: 12.48px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -65,6 +65,6 @@
 
 .searchSection {
   display: grid;
-  gap: 8.8px;
+  gap: 8px;
   margin: 0;
 }

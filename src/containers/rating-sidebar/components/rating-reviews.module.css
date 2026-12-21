@@ -1,12 +1,12 @@
 .reviews {
   display: grid;
-  gap: 9.6px;
+  gap: 10px;
 }
 
 .title {
   margin: 0;
-  padding: 0 1.6px;
-  font-size: 12.48px;
+  padding: 0 2px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -15,17 +15,17 @@
 
 .empty {
   margin: 0;
-  padding: 2.4px 1.6px;
-  font-size: 13.76px;
+  padding: 2px 2px;
+  font-size: 14px;
   line-height: 1.45;
   color: #64748b;
 }
 
 .list {
   display: grid;
-  gap: 8.8px;
+  gap: 8px;
   margin: 0;
-  padding: 2.4px 1.6px 2.4px 0;
+  padding: 2px 2px 2px 0;
   list-style: none;
   max-height: calc(100vh - 288px);
   overflow: auto;

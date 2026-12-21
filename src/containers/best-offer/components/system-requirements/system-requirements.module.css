@@ -2,9 +2,9 @@
   position: relative;
   z-index: 1;
   display: grid;
-  gap: 10.4px;
+  gap: 10px;
   margin: 8px 0 0;
-  padding: 11.2px 0 0;
+  padding: 12px 0 0;
   border-top: 1px solid rgb(24 24 27 / 10%);
 }
 
@@ -14,7 +14,7 @@
 
 .heading {
   margin: 0;
-  font-size: 11.52px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -23,7 +23,7 @@
 
 .content {
   display: grid;
-  gap: 10.4px;
+  gap: 10px;
 }
 
 .platform {
@@ -33,13 +33,13 @@
 
 .platformLabel {
   margin: 0;
-  font-size: 12.48px;
+  font-size: 12px;
   font-weight: 600;
   color: #3f3f46;
 }
 
 .html {
-  font-size: 12.48px;
+  font-size: 12px;
   line-height: 1.5;
   color: #52525b;
 }

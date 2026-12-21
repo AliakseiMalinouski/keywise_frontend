@@ -2,9 +2,9 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 5.6px 8.8px;
+  gap: 6px 8px;
   margin: 0;
-  font-size: 13.12px;
+  font-size: 14px;
   line-height: 1.45;
 }
 

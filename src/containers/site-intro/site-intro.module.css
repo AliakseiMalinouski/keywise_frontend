@@ -7,12 +7,12 @@
 .section {
   margin: 0;
   display: grid;
-  gap: 7.2px;
+  gap: 8px;
 }
 
 .sectionHeading {
   margin: 0;
-  font-size: 14.08px;
+  font-size: 14px;
   font-weight: 620;
   letter-spacing: -0.01em;
   color: #3f3f46;
@@ -20,13 +20,13 @@
 
 .paragraph {
   margin: 0;
-  font-size: 14.72px;
+  font-size: 14px;
   line-height: 1.55;
   color: #52525b;
 }
 
 .noteBlock {
-  margin: 2.4px 0 0;
+  margin: 2px 0 0;
   display: grid;
   gap: 4px;
 }
@@ -34,32 +34,32 @@
 .noteHeading4,
 .noteHeading5,
 .noteHeading6 {
-  margin: 5.6px 0 0;
+  margin: 6px 0 0;
   font-weight: 600;
   color: #52525b;
 }
 
 .noteHeading4 {
-  font-size: 13.44px;
+  font-size: 14px;
 }
 
 .noteHeading5 {
-  font-size: 12.96px;
+  font-size: 12px;
 }
 
 .noteHeading6 {
-  font-size: 12.48px;
+  font-size: 12px;
   color: #71717a;
 }
 
 .noteText {
   margin: 0;
-  font-size: 14.4px;
+  font-size: 14px;
   line-height: 1.5;
   color: #52525b;
 }
 
 .paragraph:first-of-type {
-  font-size: 15.36px;
+  font-size: 16px;
   color: #3f3f46;
 }

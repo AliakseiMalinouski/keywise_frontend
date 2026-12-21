@@ -1,7 +1,7 @@
 .item {
   display: grid;
   gap: 8px;
-  padding: 12.8px 13.6px;
+  padding: 12px 14px;
   border: 1px solid #d8dee8;
   border-radius: 10px;
   background: #fff;
@@ -11,15 +11,15 @@
 .header {
   display: flex;
   flex-wrap: wrap;
-  gap: 6.4px 8.8px;
+  gap: 6px 8px;
   align-items: center;
 }
 
 .verdictPositive,
 .verdictNegative {
-  padding: 2.88px 8px;
+  padding: 2px 8px;
   border-radius: 6px;
-  font-size: 10.88px;
+  font-size: 10px;
   font-weight: 650;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -57,7 +57,7 @@
 
 .votes {
   margin: 0;
-  padding-top: 2.4px;
+  padding-top: 2px;
   border-top: 1px solid #f1f5f9;
   font-size: 12px;
   font-weight: 500;
