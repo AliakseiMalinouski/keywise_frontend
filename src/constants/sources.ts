@@ -49,6 +49,10 @@ export const DATA_SOURCES = [
     href: 'https://isthereanydeal.com/',
   },
   {
+    name: 'NEXARDA',
+    href: 'https://www.nexarda.com/',
+  },
+  {
     name: 'Steam',
     href: STEAM_STORE_URL,
   },

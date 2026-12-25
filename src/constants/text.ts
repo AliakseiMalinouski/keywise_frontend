@@ -74,7 +74,7 @@ export const TEXT = {
   introSections: [
     {
       heading: 'Compare offers in one search',
-      text: 'Keywise brings PC game key prices from several deal aggregators into one search. Instead of opening CheapShark, GG.deals, and IsThereAnyDeal separately, enter a game title, pick your store region, and compare offers in a single table with the cheapest deal highlighted at the top.',
+      text: 'Keywise brings PC game key prices from several deal aggregators into one search. Instead of opening CheapShark, GG.deals, IsThereAnyDeal, and NEXARDA separately, enter a game title, pick your store region, and compare offers in a single table with the cheapest deal highlighted at the top.',
     },
     {
       heading: 'Pick the right store region',
@@ -86,7 +86,7 @@ export const TEXT = {
     },
     {
       heading: 'Live data from multiple deal APIs',
-      text: 'The backend combines live offers from CheapShark, GG.deals, and IsThereAnyDeal so you see a wider slice of the key market than any single site lists alone. Whether you are hunting a launch discount, checking a wishlist item, or comparing regional pricing before a sale, Keywise is meant to save a few tabs and a few minutes.',
+      text: 'The backend combines live offers from CheapShark, GG.deals, IsThereAnyDeal, and NEXARDA so you see a wider slice of the key market than any single site lists alone. Whether you are hunting a launch discount, checking a wishlist item, or comparing regional pricing before a sale, Keywise is meant to save a few tabs and a few minutes.',
     },
     {
       heading: 'Updates, disclaimers, and safe buying',
