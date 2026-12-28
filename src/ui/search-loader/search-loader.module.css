@@ -16,16 +16,6 @@
   line-height: 1.45;
 }
 
-.spinner {
-  width: 18px;
-  height: 18px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  border: 2px solid #d4d4d8;
-  border-top-color: var(--loader);
-  animation: spin 0.65s linear infinite;
-}
-
 .messageWrap {
   position: relative;
   flex: 1;
@@ -40,12 +30,6 @@
   letter-spacing: -0.01em;
   color: #27272a;
   animation: messageIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-@keyframes spin {
-  to {
-    transform: rotate(360deg);
-  }
 }
 
 @keyframes messageIn {
@@ -63,17 +47,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .spinner {
-    animation: pulse 1.2s ease-in-out infinite;
-  }
-
   .message {
     animation: none;
-  }
-}
-
-@keyframes pulse {
-  50% {
-    opacity: 0.35;
   }
 }

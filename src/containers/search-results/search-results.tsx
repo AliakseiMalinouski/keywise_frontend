@@ -7,6 +7,7 @@ import { IdleMap } from '&ui/idle-map';
 import { SearchLoader } from '&ui/search-loader';
 import { SearchResetButton } from '&ui/search-reset';
 import { StatusMessage } from '&ui/status-message';
+import { SuspenseBoundary } from '&ui/suspense-boundary';
 
 import * as styles from './search-results.module.css';
 
@@ -62,8 +63,16 @@ export function SearchResults({
         <StatusMessage kind={STATUS.error}>{error}</StatusMessage>
       )}
 
-      {wishlist && <WithListLazy games={wishlist} />}
-      {isSuccess && <OffersTableLazy data={data} />}
+      {wishlist && (
+        <SuspenseBoundary>
+          <WithListLazy games={wishlist} />
+        </SuspenseBoundary>
+      )}
+      {isSuccess && (
+        <SuspenseBoundary>
+          <OffersTableLazy data={data} />
+        </SuspenseBoundary>
+      )}
     </section>
   );
 }

@@ -12,6 +12,7 @@ export const TEXT = {
   resetSearch: 'Clear',
   resetSearchHint: 'Clear results and start over',
   loading: 'Searching…',
+  contentLoading: 'Loading…',
   searchLoadingMessages: [
     'Searching deal sites…',
     'Scanning store listings…',
