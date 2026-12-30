@@ -81,7 +81,7 @@
         margin: 0 auto;
         padding: 32px 20px 0;
         display: grid;
-        grid-template-columns: minmax(0, 1fr) min(576px, 40%);
+        grid-template-columns: minmax(0, 1fr);
         gap: 20px;
         align-items: start;
         box-sizing: border-box;
@@ -237,40 +237,6 @@
         color: #71717a;
       }
 
-      #root .kw-aside {
-        min-width: 0;
-        margin: 0;
-      }
-
-      #root .kw-panel {
-        position: sticky;
-        top: 20px;
-        display: grid;
-        gap: 14px;
-        min-height: 192px;
-        margin: 0;
-        padding: 16px 16px;
-        border: 1px solid #d4d4d8;
-        border-radius: 12px;
-        background: linear-gradient(180deg, #eef1f6 0%, #e8ecf2 100%);
-        box-shadow:
-          0 1px 2px rgb(24 24 27 / 4%),
-          inset 0 1px 0 rgb(255 255 255 / 65%);
-      }
-
-      #root .kw-panel-header {
-        display: grid;
-        gap: 4px;
-        margin: 0;
-      }
-
-      #root .kw-placeholder {
-        margin: 0;
-        font-size: 14px;
-        line-height: 1.45;
-        color: #64748b;
-      }
-
       #root .kw-noscript {
         grid-column: 1 / -1;
         margin: 0;
@@ -353,12 +319,6 @@
         user-select: none;
       }
 
-      @media (max-width: 900px) {
-        #root .kw-page {
-          grid-template-columns: 1fr;
-        }
-      }
-
       @media (max-width: 720px) {
         #root .kw-form {
           grid-template-columns: 1fr;
@@ -432,25 +392,6 @@
             </figure>
           </section>
         </section>
-
-        <aside class="kw-aside" aria-labelledby="rating-sidebar-heading">
-          <section class="kw-panel">
-            <header class="kw-panel-header">
-              <h2 id="rating-sidebar-heading" class="kw-kicker">Steam reviews</h2>
-            </header>
-            <p class="kw-placeholder">
-              Steam reviews will appear here after you search.
-              <a
-                class="kw-footer-link"
-                href="https://store.steampowered.com/"
-                rel="noopener noreferrer"
-                target="_blank"
-              >
-                Steam
-              </a>
-            </p>
-          </section>
-        </aside>
 
         <noscript>
           <p class="kw-noscript">

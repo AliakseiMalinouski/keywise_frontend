@@ -11,7 +11,6 @@ import { RatingReviews } from './components/rating-reviews.tsx';
 import * as styles from './rating-sidebar.module.css';
 
 type RatingSidebarProps = {
-  hasSearchData?: boolean;
   image?: string;
   onReviewLangChange: (reviewLang: ReviewLang) => void;
   rating: GameRating | null;
@@ -20,33 +19,7 @@ type RatingSidebarProps = {
   status: Status;
 };
 
-function placeholderMessage(
-  status: Status,
-  rating: GameRating | null,
-  image?: string,
-  reviewsLoading?: boolean,
-): string | null {
-  if (status === STATUS.idle) {
-    return TEXT.ratingIdle;
-  }
-
-  if (status === STATUS.loading && !reviewsLoading) {
-    return TEXT.ratingLoading;
-  }
-
-  if (status === STATUS.error) {
-    return TEXT.ratingEmpty;
-  }
-
-  if (status === STATUS.success && !rating && !image) {
-    return TEXT.ratingEmpty;
-  }
-
-  return null;
-}
-
 export const RatingSidebar = memo(function RatingSidebar({
-  hasSearchData = false,
   image,
   onReviewLangChange,
   rating,
@@ -54,19 +27,17 @@ export const RatingSidebar = memo(function RatingSidebar({
   reviewsLoading = false,
   status,
 }: RatingSidebarProps) {
-  const placeholder = placeholderMessage(status, rating, image, reviewsLoading);
+  const isSuccess = status === STATUS.success;
+  const placeholder = isSuccess && !rating && !image ? TEXT.ratingEmpty : null;
   const languageSelectDisabled = status === STATUS.loading;
   const headerTitle = rating?.title;
-  const contentRating =
-    rating && (status === STATUS.success || reviewsLoading) ? rating : null;
-  const showReviewList =
-    hasSearchData && (status === STATUS.success || reviewsLoading);
+  const showContent = isSuccess || reviewsLoading;
+  const contentRating = showContent ? rating : null;
   const cover =
-    status === STATUS.success && image
+    isSuccess && image
       ? { src: image, alt: rating?.title ?? TEXT.ratingTitle }
       : null;
   const reviews: SteamReview[] = contentRating?.reviews ?? [];
-  const loading = status === STATUS.loading && !reviewsLoading;
 
   return (
     <aside className={styles.sidebar} aria-labelledby="rating-sidebar-heading">
@@ -81,16 +52,11 @@ export const RatingSidebar = memo(function RatingSidebar({
           onChange={onReviewLangChange}
         />
 
-        {placeholder && (
-          <RatingPlaceholder
-            loading={loading}
-            message={placeholder}
-          />
-        )}
+        {placeholder && <RatingPlaceholder message={placeholder} />}
 
         {contentRating && <RatingContent rating={contentRating} />}
 
-        {showReviewList && (
+        {showContent && (
           <RatingReviews reviews={reviews} reviewsLoading={reviewsLoading} />
         )}
       </section>

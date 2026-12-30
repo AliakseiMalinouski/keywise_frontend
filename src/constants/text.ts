@@ -48,8 +48,6 @@ export const TEXT = {
   price: 'Price',
   link: 'Link',
   ratingTitle: 'Steam reviews',
-  ratingIdle: 'Steam reviews will appear here after you search.',
-  ratingLoading: 'Loading reviews…',
   ratingEmpty: 'Steam returned no data for this game.',
   ratingScore: 'Score',
   ratingReviews: 'reviews',

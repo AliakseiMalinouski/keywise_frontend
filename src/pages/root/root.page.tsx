@@ -42,7 +42,7 @@ export function RootPage() {
 
   return (
     <div className={styles.layout}>
-      <main className={styles.page}>
+      <main className={data ? `${styles.page} ${styles.withSidebar}` : styles.page}>
       <section className={styles.main} aria-labelledby="app-title">
         <header className={styles.header}>
           <p className={styles.kicker}>{TEXT.brand}</p>
@@ -86,15 +86,16 @@ export function RootPage() {
         />
       </section>
 
-      <RatingSidebar
-        hasSearchData={data !== null}
-        image={data?.image}
-        rating={data?.rating ?? null}
-        reviewLang={reviewLang}
-        reviewsLoading={reviewsLoading}
-        status={status}
-        onReviewLangChange={handleReviewLangChange}
-      />
+      {data && (
+        <RatingSidebar
+          image={data.image}
+          rating={data.rating ?? null}
+          reviewLang={reviewLang}
+          reviewsLoading={reviewsLoading}
+          status={status}
+          onReviewLangChange={handleReviewLangChange}
+        />
+      )}
       </main>
 
       <SiteFooter nav={<SiteNav />} />
