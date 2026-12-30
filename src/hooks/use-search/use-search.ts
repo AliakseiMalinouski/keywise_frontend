@@ -1,17 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { searchGames, SearchResponse } from "&network";
-import { DEFAULT_REVIEW_LANG, DEFAULT_SEARCH_REGION, isSearchRegion, normalizeQuery, ReviewLang, SearchRegion, STATUS, Status, TEXT } from "&constants";
-
-type SearchContext = {
-    query: string;
-    steam?: string;
-  };
-
-function regionFromUrl(params: URLSearchParams): SearchRegion {
-    const region = params.get("region")?.trim().toLowerCase();
-    return region && isSearchRegion(region) ? region : DEFAULT_SEARCH_REGION;
-}
+import { DEFAULT_REVIEW_LANG, DEFAULT_SEARCH_REGION, normalizeQuery, ReviewLang, SearchRegion, STATUS, Status, TEXT } from "&constants";
+import { isSameSearch, regionFromUrl, type SearchContext } from "./use-search.utils.ts";
 
 export const useSearch = () => {
     const [resetKey, setResetKey] = useState<number>(0);
@@ -45,7 +36,7 @@ export const useSearch = () => {
           try {
             const result = await searchGames(query, nextRegion, steam, nextReviewLang);
             setData(result);
-            setSearchContext({ query, steam: steam?.trim() || undefined });
+            setSearchContext({ query, region: nextRegion, steam: steam?.trim() || undefined });
             setStatus(STATUS.success);
             if (!options.preserveData) {
               setResetKey((key) => key + 1);
@@ -65,21 +56,21 @@ export const useSearch = () => {
 
     useEffect(() => {
         if (startedFromUrl.current) {
-            return;
+          return;
         }
 
         const params = new URLSearchParams(window.location.search);
         const game = normalizeQuery(params.get("game"));
         const hasRegion = Boolean(params.get("region")?.trim());
         if (!game && !hasRegion) {
-            return;
+          return;
         }
 
         startedFromUrl.current = true;
         const regionFromQuery = regionFromUrl(params);
         setRegion(regionFromQuery);
         if (!game) {
-            return;
+          return;
         }
 
         setQuery(game);
@@ -87,7 +78,17 @@ export const useSearch = () => {
     }, [executeSearch]);
 
     async function handleSearch(query: string, nextRegion: string, steam?: string) {
-        await executeSearch(query, nextRegion as SearchRegion, steam, reviewLang);
+        const region = nextRegion as SearchRegion;
+        if (
+            status === STATUS.success &&
+            data &&
+            searchContext &&
+            isSameSearch(searchContext, query, region, steam)
+        ) {
+            return;
+        }
+
+        await executeSearch(query, region, steam, reviewLang);
       }
     
       function handleReviewLangChange(nextReviewLang: ReviewLang) {

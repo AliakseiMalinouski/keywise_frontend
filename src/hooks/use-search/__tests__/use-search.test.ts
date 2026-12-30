@@ -60,6 +60,46 @@ describe('useSearch', () => {
     expect(result.current.outputs.data).toBe(searchResponseFixture);
   });
 
+  it.each([
+    ['the same query', 'Hades'],
+    ['a query differing only in case and spaces', '  hADES '],
+  ])('does not search again for %s, region and Steam profile', async (_label, query) => {
+    searchGamesMock.mockResolvedValue(searchResponseFixture);
+    const { result } = renderHook(() => useSearch());
+    await act(() => result.current.inputs.handleSearch('Hades', 'us', 'gabe'));
+
+    await act(() => result.current.inputs.handleSearch(query, 'us', ' gabe '));
+
+    expect(searchGamesMock).toHaveBeenCalledTimes(1);
+    expect(result.current.outputs.data).toBe(searchResponseFixture);
+  });
+
+  it.each([
+    ['the query', 'Hades II', 'us', 'gabe'],
+    ['the region', 'Hades', 'de', 'gabe'],
+    ['the Steam profile', 'Hades', 'us', 'other'],
+    ['the Steam profile is removed', 'Hades', 'us', undefined],
+  ])('searches again when %s changes', async (_label, query, region, steam) => {
+    searchGamesMock.mockResolvedValue(searchResponseFixture);
+    const { result } = renderHook(() => useSearch());
+    await act(() => result.current.inputs.handleSearch('Hades', 'us', 'gabe'));
+
+    await act(() => result.current.inputs.handleSearch(query, region, steam));
+
+    expect(searchGamesMock).toHaveBeenCalledTimes(2);
+  });
+
+  it('searches again after a failed search', async () => {
+    searchGamesMock.mockRejectedValueOnce(new Error('boom')).mockResolvedValue(searchResponseFixture);
+    const { result } = renderHook(() => useSearch());
+    await act(() => result.current.inputs.handleSearch('Hades', 'us'));
+
+    await act(() => result.current.inputs.handleSearch('Hades', 'us'));
+
+    expect(searchGamesMock).toHaveBeenCalledTimes(2);
+    expect(result.current.outputs.status).toBe(STATUS.success);
+  });
+
   it('sets error status and message on failure', async () => {
     searchGamesMock.mockRejectedValue(new Error('boom'));
     const { result } = renderHook(() => useSearch());
