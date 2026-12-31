@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 
-import type { WishlistGame } from '&network';
+import type { WishlistGame } from '&types';
 import { TEXT } from '&constants';
 import { WishlistHeader } from './wishlist-header.tsx';
 import { WishlistItem } from './wishlist-item.tsx';

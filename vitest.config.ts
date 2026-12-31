@@ -8,7 +8,7 @@ const root = path.dirname(fileURLToPath(import.meta.url));
 export default defineConfig({
   resolve: {
     alias: {
-      '&network': path.resolve(root, 'src/network'),
+      '&types': path.resolve(root, 'src/types'),
       '&constants': path.resolve(root, 'src/constants'),
       '&containers': path.resolve(root, 'src/containers'),
       '&pages': path.resolve(root, 'src/pages'),

@@ -1,4 +1,4 @@
-import type { SearchResponse } from '&network';
+import type { SearchResponse } from '&types';
 
 export const searchResponseFixture: SearchResponse = {
   result: [],

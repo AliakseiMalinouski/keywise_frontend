@@ -1,4 +1,4 @@
-import type { Offer, SearchResponse } from '&network';
+import type { Offer, SearchResponse } from '&types';
 
 export type OfferRow = {
   key: string;

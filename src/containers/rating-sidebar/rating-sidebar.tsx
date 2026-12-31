@@ -1,6 +1,6 @@
 import { memo } from 'react';
 
-import type { GameRating, SteamReview } from '&network';
+import type { GameRating, SteamReview } from '&types';
 import { STATUS, TEXT, type ReviewLang, type Status } from '&constants';
 import { RatingContent } from './components/rating-content.tsx';
 import { RatingCover } from './components/rating-cover.tsx';

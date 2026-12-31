@@ -1,9 +1,9 @@
-export { searchGames } from './search.ts';
 export type {
   BestOffer,
   GameRating,
   GameRequirements,
   Offer,
+  PlatformRequirements,
   SearchResponse,
   SteamReview,
   WishlistGame,

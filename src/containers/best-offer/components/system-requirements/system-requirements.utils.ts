@@ -1,4 +1,4 @@
-import type { GameRequirements } from '&network';
+import type { GameRequirements } from '&types';
 import { TEXT } from '&constants';
 
 import { prepareRequirementHtml } from './system-requirement-html.utils.ts';

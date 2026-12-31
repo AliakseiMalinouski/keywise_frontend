@@ -1,4 +1,4 @@
-import type { GameRating } from '&network';
+import type { GameRating } from '&types';
 
 export function steamStoreUrl(appid: number): string {
   return `https://store.steampowered.com/app/${appid}`;

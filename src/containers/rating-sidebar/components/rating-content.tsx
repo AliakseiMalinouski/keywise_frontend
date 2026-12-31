@@ -1,6 +1,6 @@
 import { memo } from 'react';
 
-import type { GameRating } from '&network';
+import type { GameRating } from '&types';
 import { RatingStoreLink } from './rating-store-link.tsx';
 import { RatingSummary } from './rating-summary.tsx';
 import * as styles from './rating-content.module.css';

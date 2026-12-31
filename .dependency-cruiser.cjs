@@ -42,7 +42,7 @@ module.exports = {
         path: '^src/router',
       },
       to: {
-        path: '^src/(containers|ui|hooks|constants|assets|network)',
+        path: '^src/(containers|ui|hooks|constants|assets|types)',
       },
     },
     {
@@ -84,9 +84,9 @@ module.exports = {
       name: 'foundation-no-upward',
       severity: 'error',
       comment:
-        'ui, hooks, constants, assets, and network must not depend on router, pages, or containers.',
+        'ui, hooks, constants, assets, and types must not depend on router, pages, or containers.',
       from: {
-        path: '^src/(ui|hooks|constants|assets|network)',
+        path: '^src/(ui|hooks|constants|assets|types)',
       },
       to: {
         path: '^src/(router|pages|containers)',
@@ -105,6 +105,18 @@ module.exports = {
       },
     },
     {
+      name: 'types-isolated',
+      severity: 'error',
+      comment: 'Domain types may only depend on other types modules.',
+      from: {
+        path: '^src/types',
+      },
+      to: {
+        path: '^src/',
+        pathNot: ['^src/types'],
+      },
+    },
+    {
       name: 'assets-isolated',
       severity: 'error',
       comment: 'Static assets must not import application code.',
@@ -114,6 +126,30 @@ module.exports = {
       to: {
         path: '^src/',
         pathNot: ['^src/assets'],
+      },
+    },
+    {
+      name: 'api-private-to-hook',
+      severity: 'error',
+      comment:
+        'A hook API (src/hooks/<hook>/api) is internal to that hook; other modules call the hook instead.',
+      from: {
+        pathNot: '^src/hooks/',
+      },
+      to: {
+        path: '^src/hooks/[^/]+/api/',
+      },
+    },
+    {
+      name: 'api-private-across-hooks',
+      severity: 'error',
+      comment: 'A hook must not import the API of another hook.',
+      from: {
+        path: '^src/hooks/([^/]+)/',
+      },
+      to: {
+        path: '^src/hooks/[^/]+/api/',
+        pathNot: '^src/hooks/$1/api/',
       },
     },
     {
@@ -157,7 +193,7 @@ module.exports = {
       },
       archi: {
         collapsePattern:
-          '^(node_modules|packages|src/(containers|pages|router|ui|hooks|constants|network))',
+          '^(node_modules|packages|src/(containers|pages|router|ui|hooks|constants|types))',
       },
     },
   },

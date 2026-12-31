@@ -1,13 +1,13 @@
 import { act, renderHook, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { searchGames } from '&network';
+import { searchGames } from '../api/index.ts';
 import { DEFAULT_SEARCH_REGION, MAX_QUERY_LENGTH, STATUS, TEXT } from '&constants';
 
 import { searchResponseFixture } from '../__fixtures__/search-response.ts';
 import { useSearch } from '../use-search.ts';
 
-vi.mock('&network', () => ({ searchGames: vi.fn() }));
+vi.mock('../api/index.ts', () => ({ searchGames: vi.fn() }));
 
 const searchGamesMock = vi.mocked(searchGames);
 

@@ -1,4 +1,4 @@
-import type { WishlistGame } from '&network';
+import type { WishlistGame } from '&types';
 
 export function getWishlistItems(games: WishlistGame[]): {
   selected: WishlistGame | undefined;

@@ -36,7 +36,7 @@ export default defineConfig({
     extensions: ['...', '.ts', '.tsx', '.jsx'],
     tsConfig: path.join(root, 'tsconfig.json'),
     alias: {
-      '&network': path.resolve(root, 'src/network'),
+      '&types': path.resolve(root, 'src/types'),
       '&constants': path.resolve(root, 'src/constants'),
       '&containers': path.resolve(root, 'src/containers'),
       '&pages': path.resolve(root, 'src/pages'),

@@ -17,7 +17,7 @@ import type {
   SearchResponse,
   SteamReview,
   WishlistGame,
-} from './search.types.ts';
+} from '&types';
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null;

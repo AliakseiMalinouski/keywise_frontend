@@ -1,6 +1,6 @@
 import { useEffect, useState, type CSSProperties } from 'react';
 
-import type { BestOffer as BestOfferData, GameRequirements } from '&network';
+import type { BestOffer as BestOfferData, GameRequirements } from '&types';
 import { TEXT } from '&constants';
 
 import { ShareButton } from './components/share_button';

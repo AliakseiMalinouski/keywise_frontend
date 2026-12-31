@@ -1,6 +1,6 @@
 import { memo, useMemo } from 'react';
 
-import type { SteamReview } from '&network';
+import type { SteamReview } from '&types';
 import { TEXT } from '&constants';
 import {
   formatCount,

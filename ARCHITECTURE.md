@@ -26,7 +26,7 @@ flowchart TD
   pages --> containers["containers"]
   containers --> ui["ui"]
   containers --> hooks["hooks"]
-  containers --> network["network"]
+  containers --> types["types"]
   containers --> constants["constants"]
   containers --> assets["assets"]
 ```
@@ -36,28 +36,29 @@ flowchart TD
 | app | `src/main.tsx` | Mounts React, global styles (`index.css`) | router |
 | router | `src/router` | Maps URLs to pages | pages |
 | pages | `src/pages` | One component per route; composes containers | containers and everything below |
-| containers | `src/containers` | Page sections with state and data: search form, results, best offer, sidebar | ui, hooks, network, constants, assets |
-| ui | `src/ui` | Presentational components: props in, markup out | network (types), constants, other ui |
-| hooks | `src/hooks` | Shared state and side effects (`useSearch`, …) | network, constants |
-| network | `src/network` | API calls, DTOs, response mapping | — |
+| containers | `src/containers` | Page sections with state and data: search form, results, best offer, sidebar | ui, hooks, types, constants, assets |
+| ui | `src/ui` | Presentational components: props in, markup out | types, constants, other ui |
+| hooks | `src/hooks` | Shared state, side effects and their API calls: `use-search/api` holds the search request, DTOs and response mapping | types, constants |
+| types | `src/types` | Domain types of the search response (`SearchResponse`, `Offer`, …) | other types |
 | constants | `src/constants` | Texts, regions, statuses, limits | other constants |
 | assets | `src/assets` | Images and other static files | — |
 
-`ui`, `hooks`, `network`, `constants` and `assets` form the foundation: none of them imports router, pages or containers.
+`ui`, `hooks`, `types`, `constants` and `assets` form the foundation: none of them imports router, pages or containers.
 
 ## Rules
 
 - Imports go only downward; a lower layer never imports a higher one.
 - A container never imports another container; pages compose them side by side.
 - `ui` and `hooks` do not import each other: a component that needs a hook is a container.
-- `constants` and `assets` import nothing outside themselves; `network` imports nothing from `src`.
+- `constants`, `types` and `assets` import nothing outside themselves.
+- An API call lives next to the hook that uses it, in `src/hooks/<hook>/api/`; it is not imported from outside that hook.
 - No circular dependencies.
 
 ## Module layout
 
 - One folder per module: `src/<layer>/<module-name>/` with the component or function, its `*.module.css` and an `index.ts`.
 - `index.ts` is the module's public API. Other modules import from the folder, not from files inside it.
-- Layers are imported through aliases: `&pages`, `&containers`, `&ui`, `&network`, `&constants` (`tsconfig.json`, `rspack.config.ts`, `vitest.config.ts`). Hooks are imported by relative path.
+- Layers are imported through aliases: `&pages`, `&containers`, `&ui`, `&types`, `&constants` (`tsconfig.json`, `rspack.config.ts`, `vitest.config.ts`). Hooks are imported by relative path.
 - Tests live next to the code in `__tests__/*.test.ts(x)`; fixtures in `__fixtures__/`.
 - Code that is not needed on first paint is loaded with `lazy()` and wrapped in `SuspenseBoundary` from `&ui/suspense-boundary`.
 
@@ -69,5 +70,6 @@ flowchart TD
 | A page section that loads or holds data | `src/containers` |
 | A reusable visual element | `src/ui` |
 | Logic shared between containers or pages | `src/hooks` |
-| A new API call or response type | `src/network` |
+| A new API call, DTO or mapping | `src/hooks/<hook>/api/` next to the hook that uses it |
+| A type shared by several layers | `src/types` |
 | User-facing text, a list of options | `src/constants` |

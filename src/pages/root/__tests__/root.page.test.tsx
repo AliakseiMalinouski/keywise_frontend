@@ -3,7 +3,7 @@ import { MemoryRouter } from 'react-router-dom';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import { DEFAULT_REVIEW_LANG, DEFAULT_SEARCH_REGION, STATUS, TEXT, type Status } from '&constants';
-import type { SearchResponse } from '&network';
+import type { SearchResponse } from '&types';
 
 import { searchResponseFixture } from '../../../hooks/use-search/__fixtures__/search-response.ts';
 import { useSearch } from '../../../hooks/use-search';

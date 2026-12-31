@@ -12,8 +12,8 @@
     "moduleResolution": "bundler",
     "allowImportingTsExtensions": true,
     "paths": {
-      "&network": ["./src/network/index.ts"],
-      "&network/*": ["./src/network/*"],
+      "&types": ["./src/types/index.ts"],
+      "&types/*": ["./src/types/*"],
       "&constants": ["./src/constants/index.ts"],
       "&containers/*": ["./src/containers/*"],
       "&pages/*": ["./src/pages/*"],
