@@ -2,6 +2,7 @@ import { memo } from 'react';
 
 import type { WishlistGame } from '&types';
 import { TEXT } from '&constants';
+
 import * as styles from './wishlist-item.module.css';
 
 type WishlistItemProps = {

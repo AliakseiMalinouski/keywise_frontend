@@ -1,6 +1,7 @@
 import { memo, useMemo } from 'react';
 
 import { TEXT } from '&constants';
+
 import { filterGameTitles } from '../../game-suggestions.utils.ts';
 import * as styles from './game-suggestions-list.module.css';
 

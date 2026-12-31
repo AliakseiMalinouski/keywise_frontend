@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 
 import type { WishlistGame } from '&types';
 import { TEXT } from '&constants';
+
 import { WishlistHeader } from './wishlist-header.tsx';
 import { WishlistItem } from './wishlist-item.tsx';
 import { getWishlistItems } from './wishlist.utils.ts';

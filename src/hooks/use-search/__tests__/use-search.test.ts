@@ -1,9 +1,9 @@
 import { act, renderHook, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { searchGames } from '../api/index.ts';
 import { DEFAULT_SEARCH_REGION, MAX_QUERY_LENGTH, STATUS, TEXT } from '&constants';
 
+import { searchGames } from '../api/index.ts';
 import { searchResponseFixture } from '../__fixtures__/search-response.ts';
 import { useSearch } from '../use-search.ts';
 

@@ -1,6 +1,7 @@
 import type { SearchResponse } from '&types';
 import { STATUS, TEXT } from '&constants';
 import { StatusMessage } from '&ui/status-message';
+
 import { OfferRow } from './offer-row.tsx';
 import * as styles from './offers-table.module.css';
 import { toRows } from './utils.ts';

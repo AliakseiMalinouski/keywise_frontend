@@ -1,6 +1,7 @@
 import type { ChangeEvent } from 'react';
 
 import { REVIEW_LANGUAGE_OPTIONS, TEXT, type ReviewLang } from '&constants';
+
 import * as styles from './rating-review-language-select.module.css';
 
 type RatingReviewLanguageSelectProps = {

@@ -1,5 +1,6 @@
 import type { GameRating } from '&types';
 import { TEXT } from '&constants';
+
 import { formatCount, positivePercent } from '../../rating-sidebar.utils.ts';
 import * as styles from './rating-summary.module.css';
 

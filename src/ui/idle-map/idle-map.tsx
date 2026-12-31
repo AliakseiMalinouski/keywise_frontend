@@ -1,6 +1,7 @@
 import { memo, useMemo } from 'react';
 
 import { TEXT, type SearchRegion } from '&constants';
+
 import { IdleMapCaption } from './components/idle-map-caption.tsx';
 import { IdleMapEuChip } from './components/idle-map-eu-chip.tsx';
 import { IdleMapRegion } from './components/idle-map-region.tsx';

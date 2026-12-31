@@ -1,14 +1,4 @@
 import type {
-  BestOfferDto,
-  GameRatingDto,
-  GameRequirementsDto,
-  OfferDto,
-  PlatformRequirementsDto,
-  SearchResponseDto,
-  SteamReviewDto,
-  WishlistGameDto,
-} from './search.dto.ts';
-import type {
   BestOffer,
   GameRating,
   GameRequirements,
@@ -18,6 +8,17 @@ import type {
   SteamReview,
   WishlistGame,
 } from '&types';
+
+import type {
+  BestOfferDto,
+  GameRatingDto,
+  GameRequirementsDto,
+  OfferDto,
+  PlatformRequirementsDto,
+  SearchResponseDto,
+  SteamReviewDto,
+  WishlistGameDto,
+} from './search.dto.ts';
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null;

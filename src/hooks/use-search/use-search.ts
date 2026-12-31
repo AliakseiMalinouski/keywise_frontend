@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import type { SearchResponse } from "&types";
-import { searchGames } from "./api/index.ts";
 import { DEFAULT_REVIEW_LANG, DEFAULT_SEARCH_REGION, normalizeQuery, ReviewLang, SearchRegion, STATUS, Status, TEXT } from "&constants";
+
+import { searchGames } from "./api/index.ts";
 import { isSameSearch, regionFromUrl, type SearchContext } from "./use-search.utils.ts";
 
 export const useSearch = () => {

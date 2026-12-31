@@ -1,4 +1,5 @@
 import { STATUS, type Status } from '&constants';
+
 import * as styles from './status-message.module.css';
 
 type StatusMessageProps = {

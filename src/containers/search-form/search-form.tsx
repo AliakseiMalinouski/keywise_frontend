@@ -10,6 +10,7 @@ import {
 } from '&constants';
 import { GameSuggestions } from '&ui/game-suggestions';
 import { Label } from '&ui/label';
+
 import * as styles from './search-form.module.css';
 import { Regions } from './components/regions';
 

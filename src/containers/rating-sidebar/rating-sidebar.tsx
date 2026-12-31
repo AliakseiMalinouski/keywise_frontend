@@ -2,6 +2,7 @@ import { memo } from 'react';
 
 import type { GameRating, SteamReview } from '&types';
 import { STATUS, TEXT, type ReviewLang, type Status } from '&constants';
+
 import { RatingContent } from './components/rating-content';
 import { RatingCover } from './components/rating-cover';
 import { RatingHeader } from './components/rating-header';

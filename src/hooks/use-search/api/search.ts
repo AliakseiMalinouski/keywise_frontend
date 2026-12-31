@@ -1,5 +1,6 @@
-import { parseSearchResponse } from './map-search-response.ts';
 import type { SearchResponse } from '&types';
+
+import { parseSearchResponse } from './map-search-response.ts';
 
 function apiOrigin(): string {
   const raw = process.env.KEYWISE_API_PATH ?? '';
