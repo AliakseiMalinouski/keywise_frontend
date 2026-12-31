@@ -6,7 +6,7 @@ import {
   formatCount,
   formatReviewDate,
   stripSteamMarkup,
-} from '../rating-sidebar.utils.ts';
+} from '../../rating-sidebar.utils.ts';
 import * as styles from './rating-review.module.css';
 
 type RatingReviewProps = {

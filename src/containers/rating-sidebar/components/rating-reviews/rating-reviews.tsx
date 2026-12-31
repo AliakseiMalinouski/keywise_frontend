@@ -2,7 +2,7 @@ import { memo } from 'react';
 
 import type { SteamReview } from '&types';
 import { TEXT } from '&constants';
-import { RatingReview } from './rating-review.tsx';
+import { RatingReview } from '../rating-review';
 import * as styles from './rating-reviews.module.css';
 
 type RatingReviewsProps = {

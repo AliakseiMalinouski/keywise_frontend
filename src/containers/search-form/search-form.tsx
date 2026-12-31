@@ -11,7 +11,7 @@ import {
 import { GameSuggestions } from '&ui/game-suggestions';
 import { Label } from '&ui/label';
 import * as styles from './search-form.module.css';
-import { Regions } from './regions.tsx';
+import { Regions } from './components/regions';
 
 type SearchFormProps = {
   disabled?: boolean;

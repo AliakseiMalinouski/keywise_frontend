@@ -2,12 +2,12 @@ import { memo } from 'react';
 
 import type { GameRating, SteamReview } from '&types';
 import { STATUS, TEXT, type ReviewLang, type Status } from '&constants';
-import { RatingContent } from './components/rating-content.tsx';
-import { RatingCover } from './components/rating-cover.tsx';
-import { RatingHeader } from './components/rating-header.tsx';
-import { RatingPlaceholder } from './components/rating-placeholder.tsx';
-import { RatingReviewLanguageSelect } from './components/rating-review-language-select.tsx';
-import { RatingReviews } from './components/rating-reviews.tsx';
+import { RatingContent } from './components/rating-content';
+import { RatingCover } from './components/rating-cover';
+import { RatingHeader } from './components/rating-header';
+import { RatingPlaceholder } from './components/rating-placeholder';
+import { RatingReviewLanguageSelect } from './components/rating-review-language-select';
+import { RatingReviews } from './components/rating-reviews';
 import * as styles from './rating-sidebar.module.css';
 
 type RatingSidebarProps = {
