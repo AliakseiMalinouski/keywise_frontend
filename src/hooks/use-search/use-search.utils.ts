@@ -1,4 +1,5 @@
-import { DEFAULT_SEARCH_REGION, isSearchRegion, normalizeQuery, type SearchRegion } from "&constants";
+import { DEFAULT_SEARCH_REGION, type SearchRegion } from "&constants";
+import { isSearchRegion, normalizeQuery } from "&utils";
 
 export type SearchContext = {
     query: string;

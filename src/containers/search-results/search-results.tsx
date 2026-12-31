@@ -2,7 +2,7 @@ import { lazy } from 'react';
 
 import type { SearchResponse } from '&types';
 import { STATUS, TEXT, type SearchRegion, type Status } from '&constants';
-import { useSearchLoadingMessage } from '../../hooks/use-search-loading-message';
+import { useSearchLoadingMessage } from '&hooks/use-search-loading-message';
 import { IdleMap } from '&ui/idle-map';
 import { SearchLoader } from '&ui/search-loader';
 import { SearchResetButton } from '&ui/search-reset';

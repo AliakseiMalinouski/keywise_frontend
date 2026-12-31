@@ -1,5 +1,6 @@
-import { DATA_SOURCES, TEXT } from '&constants';
+import { TEXT } from '&constants';
 
+import { DATA_SOURCES } from '../../site-footer.const.ts';
 import * as styles from '../../site-footer.module.css';
 import { Subheading } from '../subheading';
 

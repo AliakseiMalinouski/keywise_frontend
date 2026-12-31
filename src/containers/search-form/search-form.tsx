@@ -3,11 +3,10 @@ import { useEffect, useState, type FormEvent } from 'react';
 import {
   MAX_QUERY_LENGTH,
   MAX_STEAM_LENGTH,
-  normalizeQuery,
-  normalizeSteam,
   TEXT,
   type SearchRegion,
 } from '&constants';
+import { normalizeQuery, normalizeSteam } from '&utils';
 import { GameSuggestions } from '&ui/game-suggestions';
 import { Label } from '&ui/label';
 

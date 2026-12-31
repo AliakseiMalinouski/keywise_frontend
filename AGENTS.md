@@ -2,7 +2,7 @@
 
 ## Architecture
 
-Read [ARCHITECTURE.md](ARCHITECTURE.md) before changing code. It describes the stack, the layers (`main.tsx` → router → pages → containers → ui, hooks, types, constants, assets), the import rules between them and where new code goes.
+Read [ARCHITECTURE.md](ARCHITECTURE.md) before changing code. It describes the stack, the layers (`main.tsx` → router → pages → containers → ui, hooks, utils, types, constants, assets), the import rules between them and where new code goes.
 
 Imports must follow the layer rules; `yarn lint:deps` checks them.
 

@@ -42,7 +42,7 @@ module.exports = {
         path: '^src/router',
       },
       to: {
-        path: '^src/(containers|ui|hooks|constants|assets|types)',
+        path: '^src/(containers|ui|hooks|utils|constants|assets|types)',
       },
     },
     {
@@ -84,9 +84,9 @@ module.exports = {
       name: 'foundation-no-upward',
       severity: 'error',
       comment:
-        'ui, hooks, constants, assets, and types must not depend on router, pages, or containers.',
+        'ui, hooks, utils, constants, assets, and types must not depend on router, pages, or containers.',
       from: {
-        path: '^src/(ui|hooks|constants|assets|types)',
+        path: '^src/(ui|hooks|utils|constants|assets|types)',
       },
       to: {
         path: '^src/(router|pages|containers)',
@@ -102,6 +102,18 @@ module.exports = {
       to: {
         path: '^src/',
         pathNot: ['^src/constants'],
+      },
+    },
+    {
+      name: 'utils-pure',
+      severity: 'error',
+      comment: 'Utils are pure functions; they may use only constants, types and other utils.',
+      from: {
+        path: '^src/utils',
+      },
+      to: {
+        path: '^src/',
+        pathNot: ['^src/(utils|constants|types)'],
       },
     },
     {
@@ -193,7 +205,7 @@ module.exports = {
       },
       archi: {
         collapsePattern:
-          '^(node_modules|packages|src/(containers|pages|router|ui|hooks|constants|types))',
+          '^(node_modules|packages|src/(containers|pages|router|ui|hooks|utils|constants|types))',
       },
     },
   },

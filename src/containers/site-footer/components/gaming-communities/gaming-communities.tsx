@@ -1,5 +1,6 @@
-import { GAMING_COMMUNITIES, TEXT } from '&constants';
+import { TEXT } from '&constants';
 
+import { GAMING_COMMUNITIES } from '../../site-footer.const.ts';
 import * as styles from '../../site-footer.module.css';
 import { Subheading } from '../subheading';
 

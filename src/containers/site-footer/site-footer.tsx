@@ -1,15 +1,11 @@
 import type { ReactNode } from 'react';
 
-import {
-  ALTERNATIVE_TO,
-  GITHUB,
-  TEXT,
-  VIBED_MARKET,
-} from '&constants';
+import { TEXT } from '&constants';
 
 import { DataSources } from './components/data-sources';
 import { GamingCommunities } from './components/gaming-communities';
 import { Subheading } from './components/subheading';
+import { ALTERNATIVE_TO, GITHUB, VIBED_MARKET } from './site-footer.const.ts';
 import * as styles from './site-footer.module.css';
 
 type SiteFooterProps = {

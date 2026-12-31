@@ -38,7 +38,9 @@ export default defineConfig({
     alias: {
       '&types': path.resolve(root, 'src/types'),
       '&constants': path.resolve(root, 'src/constants'),
+      '&utils': path.resolve(root, 'src/utils'),
       '&containers': path.resolve(root, 'src/containers'),
+      '&hooks': path.resolve(root, 'src/hooks'),
       '&pages': path.resolve(root, 'src/pages'),
       '&ui': path.resolve(root, 'src/ui'),
     },

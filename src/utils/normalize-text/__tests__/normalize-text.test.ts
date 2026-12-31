@@ -1,11 +1,8 @@
 import { describe, expect, it } from 'vitest';
 
-import {
-  MAX_QUERY_LENGTH,
-  MAX_STEAM_LENGTH,
-  normalizeQuery,
-  normalizeSteam,
-} from '../input-limits.ts';
+import { MAX_QUERY_LENGTH, MAX_STEAM_LENGTH } from '&constants';
+
+import { normalizeQuery, normalizeSteam } from '../normalize-text.ts';
 
 describe('normalizeQuery', () => {
   it.each([null, undefined, '', '   '])('returns empty string for %j', (input) => {

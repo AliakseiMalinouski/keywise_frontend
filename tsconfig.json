@@ -15,7 +15,9 @@
       "&types": ["./src/types/index.ts"],
       "&types/*": ["./src/types/*"],
       "&constants": ["./src/constants/index.ts"],
+      "&utils": ["./src/utils/index.ts"],
       "&containers/*": ["./src/containers/*"],
+      "&hooks/*": ["./src/hooks/*"],
       "&pages/*": ["./src/pages/*"],
       "&ui/*": ["./src/ui/*"]
     },
