@@ -73,6 +73,17 @@ Not every source supports every region. CheapShark lists US prices in USD only. 
 - [NEXARDA](https://www.nexarda.com/): per-store PC prices from official stores and keyshops.
 - [Steam](https://store.steampowered.com/): reviews, system requirements, artwork and wishlists (no prices).
 
+## Official stores and keyshops
+
+Keywise shows two kinds of sellers:
+
+- **Official stores** sell keys supplied by publishers: Steam, GOG, Humble, Fanatical, Green Man Gaming and other authorized retailers.
+- **Keyshops** are marketplaces where third-party sellers resell keys, such as Eneba, Kinguin or Gamivo. They are often cheaper, but the key comes from an individual seller, so the risk of a revoked key, a wrong region or a poor refund policy is higher.
+
+Keyshop prices come from GG.deals (its lowest keyshop price) and from NEXARDA (every store NEXARDA does not mark as official). CheapShark and IsThereAnyDeal list official stores only.
+
+Keywise keeps keyshop offers in the results, because for many players they are part of the real market price. It does not hide the difference, though: when the best offer comes from a keyshop, the best-offer card shows a **Keyshop** badge. Hover over it to see a reminder to check the seller's reviews and activation region before you buy.
+
 ## Buying safely
 
 Prices and availability come from third-party services and change often, so results are loaded live when you search. Keywise is not responsible for the sellers on the marketplaces. Before you buy:
