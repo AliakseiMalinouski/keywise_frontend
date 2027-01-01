@@ -6,6 +6,10 @@ Read [ARCHITECTURE.md](ARCHITECTURE.md) before changing code. It describes the s
 
 Imports must follow the layer rules; `yarn lint:deps` checks them.
 
+## Performance
+
+Read [CORE_WEB_VITALS.md](CORE_WEB_VITALS.md) before changes that can affect loading or rendering. Performance targets are set for mobile: check the impact with the Lighthouse mobile profile and keep the metrics within the "Good" thresholds listed there.
+
 ## Commands
 
 - `yarn dev` - Start the dev server
