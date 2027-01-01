@@ -28,6 +28,8 @@ export const TEXT = {
   empty: 'Nothing found',
   bestOffer: 'Best offer',
   keyshopBadge: 'Keyshop',
+  officialBadge: 'Official',
+  officialHint: 'Official store that sells keys supplied by publishers.',
   keyshopHint:
     'This price is from a keyshop. Check the seller\'s reviews and activation region before you buy.',
   systemRequirements: 'System requirements',
@@ -102,8 +104,8 @@ export const TEXT = {
           text: 'Keyshops are marketplaces where third-party sellers resell keys, such as Eneba, Kinguin or Gamivo. They are often cheaper, but the key comes from an individual seller, so the risk of a revoked key, a wrong region or a poor refund policy is higher. Keyshop prices come from GG.deals (its lowest keyshop price) and from NEXARDA (every store NEXARDA does not mark as official).',
         },
         {
-          heading: 'The Keyshop badge',
-          text: 'When the best offer comes from a keyshop, the best-offer card shows a Keyshop badge. Hover over it to see a reminder to check the seller\'s reviews and activation region before you buy.',
+          heading: 'Official and Keyshop badges',
+          text: 'Every offer, in the best-offer card and in the table, carries a badge: Official for an authorized store, Keyshop for a third-party seller. Hover over a Keyshop badge to see a reminder to check the seller\'s reviews and activation region before you buy.',
         },
       ],
     },

@@ -30,7 +30,7 @@ The app queries the [Keywise API](https://github.com/AliakseiMalinouski/keywise)
 ## What you get
 
 - **Best offer.** The cheapest deal for your region, with the store, source and price in the region currency when available.
-- **Keyshop badge.** When the best offer comes from a keyshop or grey-market seller rather than an official store, the card says so, with a reminder to check the seller before you buy.
+- **Official and Keyshop badges.** Every offer, in the best-offer card and in the table, is marked as **Official** or **Keyshop**, so you can see at a glance whether the key comes from an authorized store or a third-party seller.
 - **All offers in one table.** Every offer from every source, so you can pick a store you trust even if it is not the cheapest.
 - **Steam wishlist check.** Paste a Steam profile link or SteamID64 to see whether the game is on that wishlist. The wishlist must be public.
 - **Steam reviews.** The review summary and recent player reviews appear beside the prices, so you can weigh price against community feedback. Reviews can be filtered by language.
@@ -82,7 +82,7 @@ Keywise shows two kinds of sellers:
 
 Keyshop prices come from GG.deals (its lowest keyshop price) and from NEXARDA (every store NEXARDA does not mark as official). CheapShark and IsThereAnyDeal list official stores only.
 
-Keywise keeps keyshop offers in the results, because for many players they are part of the real market price. It does not hide the difference, though: when the best offer comes from a keyshop, the best-offer card shows a **Keyshop** badge. Hover over it to see a reminder to check the seller's reviews and activation region before you buy.
+Keywise keeps keyshop offers in the results, because for many players they are part of the real market price. It does not hide the difference, though: every offer, in the best-offer card and in the table, carries a badge. **Official** marks an authorized store, **Keyshop** marks a third-party seller. Hover over a Keyshop badge to see a reminder to check the seller's reviews and activation region before you buy.
 
 ## Buying safely
 

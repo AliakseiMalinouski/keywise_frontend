@@ -1,6 +1,7 @@
 import { memo } from 'react';
 
 import { TEXT } from '&constants';
+import { SellerBadge } from '&ui/seller-badge';
 
 import * as styles from './offers-table.module.css';
 import type { OfferRow as OfferRowData } from './utils.ts';
@@ -21,8 +22,9 @@ export const OfferRow = memo(({ row }: OfferRowProps) => {
       <span role="cell" className={styles.td}>
         {row.marketplace}
       </span>
-      <span role="cell" className={styles.td}>
+      <span role="cell" className={`${styles.td} ${styles.shopCell}`}>
         {row.source}
+        <SellerBadge isKeyshop={row.isKeyshop} />
       </span>
       <span role="cell" className={styles.td}>
         {row.title}

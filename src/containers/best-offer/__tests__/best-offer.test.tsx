@@ -27,7 +27,7 @@ function renderOffer(isKeyshop: boolean) {
   );
 }
 
-describe('BestOffer keyshop badge', () => {
+describe('BestOffer seller badge', () => {
   afterEach(() => {
     cleanup();
   });
@@ -38,9 +38,9 @@ describe('BestOffer keyshop badge', () => {
     expect(screen.getByTitle(TEXT.keyshopHint).textContent).toBe(TEXT.keyshopBadge);
   });
 
-  it('hides the badge for a retail offer', () => {
+  it('shows the official badge for a retail offer', () => {
     renderOffer(false);
 
-    expect(screen.queryByText(TEXT.keyshopBadge)).toBeNull();
+    expect(screen.getByTitle(TEXT.officialHint).textContent).toBe(TEXT.officialBadge);
   });
 });

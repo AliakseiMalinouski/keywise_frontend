@@ -2,6 +2,7 @@ import { useEffect, useState, type CSSProperties } from 'react';
 
 import type { BestOffer as BestOfferData, GameRequirements } from '&types';
 import { TEXT } from '&constants';
+import { SellerBadge } from '&ui/seller-badge';
 
 import { ShareButton } from './components/share_button';
 import { SystemRequirements } from './components/system-requirements';
@@ -71,11 +72,7 @@ export function BestOffer({ offer, requirements, copied, onShare }: BestOfferPro
         <header className={styles.header}>
           <div className={styles.kickerRow}>
             <p className={styles.kicker}>{TEXT.bestOffer}</p>
-            {offer.isKeyshop && (
-              <span className={styles.keyshopBadge} title={TEXT.keyshopHint}>
-                {TEXT.keyshopBadge}
-              </span>
-            )}
+            <SellerBadge isKeyshop={offer.isKeyshop} tone={hasImage ? 'inverse' : 'default'} />
           </div>
           <h3 className={styles.title}>{offer.title}</h3>
         </header>

@@ -9,6 +9,7 @@ export type OfferRow = {
   currency: string;
   url: string;
   isBest: boolean;
+  isKeyshop: boolean;
 };
 
 function isBestOffer(
@@ -39,6 +40,7 @@ export function toRows(data: SearchResponse): OfferRow[] {
       currency: offer.price.currency,
       url: offer.url,
       isBest: isBestOffer(block.source, offer, data.best),
+      isKeyshop: offer.isKeyshop,
     })),
   );
 

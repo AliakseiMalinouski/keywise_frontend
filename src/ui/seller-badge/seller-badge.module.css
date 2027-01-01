@@ -1,0 +1,29 @@
+.badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.official {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.keyshop {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.inverse {
+  color: #18181b;
+}
+
+.official.inverse {
+  background: #4ade80;
+}
+
+.keyshop.inverse {
+  background: #fbbf24;
+}

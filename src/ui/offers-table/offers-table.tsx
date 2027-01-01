@@ -1,3 +1,5 @@
+import { useMemo } from 'react';
+
 import type { SearchResponse } from '&types';
 import { STATUS, TEXT } from '&constants';
 import { StatusMessage } from '&ui/status-message';
@@ -11,7 +13,7 @@ type OffersTableProps = {
 };
 
 export function OffersTable({ data }: OffersTableProps) {
-  const rows = toRows(data);
+  const rows = useMemo(() => toRows(data), [data]);
 
   if (rows.length === 0) {
     return <StatusMessage kind={STATUS.empty}>{TEXT.empty}</StatusMessage>;
