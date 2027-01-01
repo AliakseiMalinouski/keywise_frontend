@@ -13,7 +13,7 @@ Keywise frontend is a client-rendered React SPA organised in layers: each layer 
 | Static checks | dependency-cruiser (layer rules), knip (unused files and exports) |
 | Hosting | Vercel (`vercel.json`: build, security headers) |
 
-The backend is the [Keywise API](https://github.com/AliakseiMalinouski/keywise). Its URL comes from `KEYWISE_API_PATH` at build time; `yarn dev` uses `http://localhost:3000/`.
+The backend is the [Keywise API](https://github.com/AliakseiMalinouski/keywise). Its URL is set at build time; `yarn dev` uses `http://localhost:3000/`.
 
 `index.html` and `about.html` are static shells with SEO markup and the first-paint layout; React mounts into `#root` inside them.
 
