@@ -88,11 +88,11 @@ export default defineConfig({
       ],
     }),
     new rspack.HtmlRspackPlugin({
-      template: './index.html',
+      template: './templates/index.html',
     }),
     // Static hosting has no SPA fallback, so client routes need their own HTML file.
     new rspack.HtmlRspackPlugin({
-      template: './about.html',
+      template: './templates/about.html',
       filename: 'about/index.html',
     }),
     new rspack.DefinePlugin({

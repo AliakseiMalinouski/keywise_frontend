@@ -94,7 +94,7 @@ Prices and availability come from third-party services and change often, so resu
 
 ## Under the hood
 
-The interface is a client-rendered SPA, but the homepage ships with a static layer so search engines and messengers get a clear English title, description, canonical URL, sitemap, and Open Graph preview (`public/og-image.webp`, 1200×630). A lightweight HTML shell in `index.html` gives crawlers and the first paint something meaningful before JavaScript loads.
+The interface is a client-rendered SPA, but the homepage ships with a static layer so search engines and messengers get a clear English title, description, canonical URL, sitemap, and Open Graph preview (`public/og-image.webp`, 1200×630). A lightweight HTML shell in `templates/index.html` gives crawlers and the first paint something meaningful before JavaScript loads.
 
 Page views go to Google Analytics through the Google tag. Enhanced measurement records page loads, client-side moves such as `/about/`, scrolls, and outbound clicks. A search that stays on `/` and does not change the address is not a separate hit.
 
