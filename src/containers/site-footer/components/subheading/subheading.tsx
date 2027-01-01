@@ -10,7 +10,7 @@ type SubheadingProps = {
 export function Subheading({ title, children }: SubheadingProps) {
   return (
     <>
-      <h3 className={styles.subheading}>{title}</h3>
+      <h2 className={styles.subheading}>{title}</h2>
       {children}
     </>
   );

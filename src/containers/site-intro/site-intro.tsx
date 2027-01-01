@@ -2,27 +2,11 @@ import { TEXT } from '&constants';
 
 import * as styles from './site-intro.module.css';
 
-function IntroNote({
-  depth,
-  heading,
-  text,
-}: {
-  depth: 4 | 5 | 6;
-  heading: string;
-  text: string;
-}) {
-  const HeadingTag = depth === 4 ? 'h4' : depth === 5 ? 'h5' : 'h6';
-  const headingClass =
-    depth === 4
-      ? styles.noteHeading4
-      : depth === 5
-        ? styles.noteHeading5
-        : styles.noteHeading6;
-
+function IntroNote({ heading, text }: { heading: string; text: string }) {
   return (
     <div className={styles.noteBlock}>
-      <HeadingTag className={headingClass}>{heading}</HeadingTag>
-      <p className={styles.noteText}>{text}</p>
+      <h4 className={styles.noteHeading}>{heading}</h4>
+      <p className={styles.paragraph}>{text}</p>
     </div>
   );
 }
@@ -35,13 +19,8 @@ export function SiteIntroSections() {
           <h3 className={styles.sectionHeading}>{section.heading}</h3>
           <p className={styles.paragraph}>{section.text}</p>
           {'notes' in section &&
-            section.notes?.map((note, index) => (
-              <IntroNote
-                key={note.heading}
-                depth={(index + 4) as 4 | 5 | 6}
-                heading={note.heading}
-                text={note.text}
-              />
+            section.notes?.map((note) => (
+              <IntroNote key={note.heading} heading={note.heading} text={note.text} />
             ))}
         </section>
       ))}

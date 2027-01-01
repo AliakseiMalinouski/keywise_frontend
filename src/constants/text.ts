@@ -69,7 +69,6 @@ export const TEXT = {
     'Keywise compares PC game key prices from several deal aggregators in one search—free, in your browser, with optional Steam wishlist and review context.',
   searchFormHeading: 'Search by game and region',
   resultsSectionHeading: 'Search results',
-  footerSectionHeading: 'Site information',
   footerNavHeading: 'Page links',
   footerSourcesHeading: 'Price data sources',
   footerCommunitiesHeading: 'Gaming communities',

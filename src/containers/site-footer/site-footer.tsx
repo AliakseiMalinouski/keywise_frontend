@@ -15,7 +15,6 @@ type SiteFooterProps = {
 export function SiteFooter({ nav }: SiteFooterProps) {
   return (
     <footer className={styles.footer}>
-      <h2 className={styles.sectionHeading}>{TEXT.footerSectionHeading}</h2>
       <Subheading title={TEXT.footerNavHeading}>
         {nav ? <div className={styles.nav}>{nav}</div> : null}
       </Subheading>
