@@ -21,6 +21,7 @@ export const searchResponseDtoFixture: SearchResponseDto = {
     url: 'https://example.com/hades',
     region: 'eu',
     price: { amount: 12.5, currency: 'EUR' },
+    isKeyshop: false,
     marketplace: 'Steam',
     image: 'https://example.com/hades.jpg',
   },

@@ -27,6 +27,9 @@ export const TEXT = {
   searchFailed: 'Search failed',
   empty: 'Nothing found',
   bestOffer: 'Best offer',
+  keyshopBadge: 'Keyshop',
+  keyshopHint:
+    'This price is from a keyshop. Check the seller\'s reviews and activation region before you buy.',
   systemRequirements: 'System requirements',
   requirementsPc: 'PC',
   requirementsMac: 'macOS',

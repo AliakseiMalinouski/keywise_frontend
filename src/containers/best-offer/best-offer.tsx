@@ -61,15 +61,22 @@ export function BestOffer({ offer, requirements, copied, onShare }: BestOfferPro
         className={hasImage ? `${styles.card} ${styles.cardWithImage}` : styles.card}
         aria-label={`${TEXT.bestOffer}: ${offer.title}`}
       >
-        {hasImage ? (
+        {hasImage && (
           <div
             className={`${styles.cardBackdrop} ${imageLoaded ? styles.cardBackdropReady : ''}`}
             style={backgroundStyle(offer.image!)}
             aria-hidden
           />
-        ) : null}
+        )}
         <header className={styles.header}>
-          <p className={styles.kicker}>{TEXT.bestOffer}</p>
+          <div className={styles.kickerRow}>
+            <p className={styles.kicker}>{TEXT.bestOffer}</p>
+            {offer.isKeyshop && (
+              <span className={styles.keyshopBadge} title={TEXT.keyshopHint}>
+                {TEXT.keyshopBadge}
+              </span>
+            )}
+          </div>
           <h3 className={styles.title}>{offer.title}</h3>
         </header>
         <p className={styles.price}>

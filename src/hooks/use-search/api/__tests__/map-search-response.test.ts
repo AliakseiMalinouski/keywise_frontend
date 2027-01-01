@@ -27,6 +27,7 @@ describe('parseSearchResponse', () => {
       url: 'https://example.com/hades',
       region: 'eu',
       price: { amount: 12.5, currency: 'EUR' },
+      isKeyshop: false,
     });
     expect(result.best).toMatchObject({
       marketplace: 'Steam',
@@ -54,6 +55,13 @@ describe('parseSearchResponse', () => {
     expect(result.requirements).toBeNull();
     expect(result.wishlist).toBeUndefined();
     expect(result).not.toHaveProperty('image');
+  });
+
+  it('maps the keyshop flag of the best offer', () => {
+    const dto = build();
+    dto.best!.isKeyshop = true;
+
+    expect(parseSearchResponse(dto).best?.isKeyshop).toBe(true);
   });
 
   describe('images', () => {

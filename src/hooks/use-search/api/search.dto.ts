@@ -9,6 +9,7 @@ export type OfferDto = {
   url: string;
   region?: string;
   price: OfferPriceDto;
+  isKeyshop?: boolean;
 };
 
 type SourceResultDto = {

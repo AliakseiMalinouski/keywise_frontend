@@ -46,6 +46,7 @@ function mapOffer(dto: OfferDto): Offer {
       amount: dto.price.amount,
       currency: dto.price.currency,
     },
+    isKeyshop: readBoolean(dto.isKeyshop) ?? false,
   };
 }
 
