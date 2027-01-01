@@ -90,6 +90,24 @@ export const TEXT = {
       text: 'The backend combines live offers from CheapShark, GG.deals, IsThereAnyDeal, and NEXARDA so you see a wider slice of the key market than any single site lists alone. Whether you are hunting a launch discount, checking a wishlist item, or comparing regional pricing before a sale, Keywise is meant to save a few tabs and a few minutes.',
     },
     {
+      heading: 'Official stores and keyshops',
+      text: 'Keywise shows offers from two kinds of sellers and keeps keyshop offers in the results, because for many players they are part of the real market price. It does not hide the difference, though.',
+      notes: [
+        {
+          heading: 'Official stores',
+          text: 'Official stores sell keys supplied by publishers: Steam, GOG, Humble, Fanatical, Green Man Gaming and other authorized retailers. CheapShark and IsThereAnyDeal list official stores only.',
+        },
+        {
+          heading: 'Keyshops',
+          text: 'Keyshops are marketplaces where third-party sellers resell keys, such as Eneba, Kinguin or Gamivo. They are often cheaper, but the key comes from an individual seller, so the risk of a revoked key, a wrong region or a poor refund policy is higher. Keyshop prices come from GG.deals (its lowest keyshop price) and from NEXARDA (every store NEXARDA does not mark as official).',
+        },
+        {
+          heading: 'The Keyshop badge',
+          text: 'When the best offer comes from a keyshop, the best-offer card shows a Keyshop badge. Hover over it to see a reminder to check the seller\'s reviews and activation region before you buy.',
+        },
+      ],
+    },
+    {
       heading: 'Updates, disclaimers, and safe buying',
       text: 'Results load when you search, so listings reflect current deals rather than cached snapshots. Prices and availability come from third-party APIs and change often.',
       notes: [
